@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Sinaleiro de Status</title>
+        <style>
+            h1 {
+                text-align : center;
+            }
+
+            #status-box {
+                color: white;
+                font-weight: bold;
+                line-height: 100px;
+
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+             button{
+                display: block;
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 20px;
+            }
+
+            h2 {
+                text-align : center;
+            }
+            #sensitive-box{
+                color: white;
+                font-weight: bold;
+                line-height: 100px;
+                cursor: pointer;
+
+                margin-left: auto;
+                margin-right: auto;
+                margin-top: 40px;
+            }
+
+           
+           
+        </style>
+    </head>
+    <body>
+    
+        <h1>Sinaleiro de Status</h1>
+        
+        <div id="status-box" style="width: 200px; height: 100px; background: grey; text-align: center;">
+            Clique no botão
+        </div>
+        
+        <button onclick="mudarStatus()">Mudar Status</button>
+
+        <h2>Um Falso Botão?</h2>
+        
+        <div id="sensitive-box" style="width: 200px; height: 100px; background: grey; text-align: center;">
+            Sou interativo!
+        </div>
+        
+
+        <script>
+
+            // O código JavaScript irá aqui
+
+
+
+            var estado = 0;
+           
+            function mudarStatus() {
+
+                var cor = document.getElementById("status-box");
+
+                //document.getElementById("status-box") = style.alignItems = "center";
+
+                if (estado === 0) {
+                    cor.style.background = "green";
+                    cor.innerText = "PODE CONTINUAR";
+                    estado = 1;
+                }        
+                else if (estado === 1) {
+
+                    cor.style.background = "yellow";
+                    cor.innerText = "Atenção";
+                    estado = 2;
+                }    
+
+                else if (estado === 2) {
+
+                    cor.style.background = "red";
+                    cor.innerText = "PARE";
+                    estado = 3;   
+                }  
+
+                else {
+
+                    cor.style.background = "green";
+                    cor.innerText = "PODE CONTINUAR";
+                    estado = 1;    
+
+                }
+            }      
+
+            var sensitive = document.getElementById('sensitive-box');
+               
+                sensitive.addEventListener('click', clicar)
+                sensitive.addEventListener('mouseenter', entrar)
+                sensitive.addEventListener('mouseout', sair)
+
+            function clicar () { 
+              
+                sensitive.innerText = "Não sou um botão!"
+                sensitive.style.background = "red"
+            }
+
+            function entrar() {
+                sensitive.innerText = "Bem-vindo!"
+                sensitive.style.background = "blue"
+            }
+
+            function sair(){
+                
+                sensitive.innerText = "Até logo!"
+                sensitive.style.background = "grey"
+            }
+               
+
+   
+
+              
+        </script>
+        
+    </body>
+</html>

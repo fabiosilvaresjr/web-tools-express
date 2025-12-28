@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fabio Web Tools</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; color: #333; margin: 0; padding: 20px; }
+        .container { max-width: 600px; margin: auto; background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; }
+        
+        h1 { color: #2c3e50; margin-bottom: 5px; }
+        h2 { color: #34495e; font-size: 1.2rem; margin-top: 20px; border-bottom: 2px solid #8484ff; display: inline-block; padding-bottom: 5px; }
+        
+        .section-box { margin-bottom: 30px; padding: 10px; }
+        
+        ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+        
+        button { 
+            background-color: #8484ff; color: white; border: none; padding: 10px 15px; 
+            border-radius: 8px; cursor: pointer; transition: 0.3s; width: 180px; font-weight: bold;
+        }
+        button:hover { background-color: #5454ff; transform: scale(1.05); }
+        hr { border: 0; height: 1px; background: #ddd; margin: 40px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛠️ Fabio Web Tools</h1>
+        <p>Hub central de projetos e utilitários</p>
+
+        <section class="section-box">
+            <h2>⚙️ Utilitários</h2>
+            <ul>
+                <li><a href="/imc"><button>⚖️ Calcular IMC</button></a></li>
+                <li><a href="/multas"><button>🚗 Sistema de Multas</button></a></li>
+                <li><a href="/media"><button>📚 Média do Aluno</button></a></li>
+            </ul>
+        </section>
+
+        <section class="section-box">
+            <h2>🔢 Matemática</h2>
+            <ul>
+                <li><a href="/tabuada"><button>✖️ Tabuada</button></a></li>
+                <li><a href="/somador"><button>➕ Somador</button></a></li>
+                <li><a href="/analisador"><button>📊 Analisador</button></a></li>
+                <li><a href="/contador"><button>🔢 Contador</button></a></li>
+            </ul>
+        </section>
+
+        <section class="section-box">
+            <h2>🎨 Visual & Interativo</h2>
+            <ul>
+                <li><a href="/idade-genero"><button>👶 Idade e Gênero</button></a></li>
+                <li><a href="/sinaleiro"><button>🚦 Sinaleiro</button></a></li>
+                <li><a href="/hora"><button>⏰ Hora do Dia</button></a></li>
+            </ul>
+        </section>
+
+        <hr>
+        <p style="font-size: 0.8rem; color: #777;"><i>Desenvolvido com Node.js + Express</i></p>
+    </div>
+</body>
+</html>
