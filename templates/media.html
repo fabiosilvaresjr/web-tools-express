@@ -1,28 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv"X-UA-Compatible" content "ie=edge">
-        <title>Document</title> 
-    </head>
-    <body>
-        <h1>Calculadora média dos alunos</h1>
-        <script>
-            var nome = prompt('Digite o nome do aluno: ');
-            var nota1 = Number(prompt('Digite a primeira nota do aluno:'));
-            var nota2 = Number(prompt("Digite a segunda nota: "));
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Média</title> 
 
-            var soma = (nota1 + nota2)/2;
-            if (soma >= 7) {
-                document.write('PARABÉNS! Você foi aprovado! ');
-            } else {
-                document.write('Você está reprovado!');
-            }
-            
-            document.write ('<br /> A média do ' + nome + ' é de ' + soma); // essa br é uma forma de quebrar a linha  
-            
-        </script>
+    <link rel="stylesheet" href="/css/media.css">
+    <link rel="stylesheet" href="/css/global.css">
+</head>
+<body>
 
-    </body>
+    <h1>📚 Boletim Escolar</h1>
+
+    <div id="calculadora-box">
+        <label>Nome do Aluno:</label>
+        <input type="text" id="nome" placeholder="Ex: Fabio Silvares">
+
+        <label>Nota do 1º Bimestre:</label>
+        <input type="number" id="n1" placeholder="0 a 10" step="0.1">
+
+        <label>Nota do 2º Bimestre:</label>
+        <input type="number" id="n2" placeholder="0 a 10" step="0.1">
+
+        <button onclick="calcularMedia()">Calcular Média</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    <a href="/" class="btn-voltar" style="margin-top: 20px; color: white; border-color: white;">⬅ Voltar ao Menu</a>
+
+    <script src="/js/media.js"></script>
+
+</body>
 </html>

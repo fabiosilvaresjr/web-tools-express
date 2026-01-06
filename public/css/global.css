@@ -1,0 +1,35 @@
+/* --- RESET E ESTRUTURA GLOBAL --- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(84, 84, 255); /* O azul padrão de fundo */
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    min-height: 100vh; 
+    margin: 0;
+}
+
+h1 {
+    color: white; 
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+}
+
+/* --- BOTÃO VOLTAR --- */
+.btn-voltar {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #eee; /* legível no fundo azul */
+    border: 1px solid #eee;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background-color: white;
+    color: #333;
+}

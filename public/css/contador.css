@@ -1,0 +1,71 @@
+/* --- CAIXA PRINCIPAL --- */
+#calculadora-box {
+    background-color: lightblue;
+    width: 450px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Inputs e Labels */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+input[type="number"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Botões */
+.btn-group {
+    display: flex;
+    gap: 10px; /* Espaço entre os botões */
+}
+
+button {
+    flex: 1; /* Faz os botões ocuparem tamanho igual */
+    padding: 12px;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button#btn-contar { background: #4141ff; }
+button#btn-contar:hover { background: #2828ff; }
+
+button#btn-limpar { background: #ff4141; }
+button#btn-limpar:hover { background: #cc0000; }
+
+/* --- RESULTADO --- */
+#res {
+    width: 450px;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+    background: white;
+    display: none; /* Começa escondido */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    word-wrap: break-word; /* Quebra linha se a contagem for longa */
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Averiguação do DETRAN</title>
+
+    <link rel="stylesheet" href="/css/multas.css">
+    
+    <link rel="stylesheet" href="/css/global.css">
+</head>
+<body>
+
+    <h1>Sistema de Multas Inteligente</h1>
+
+    <div id="calculadora-box">
+        <label for="velocidade">Velocidade do carro (Km/h):</label>
+        <input type="number" id="velocidade" placeholder="Ex: 80">
+        <button onclick="identificar()">Verificar Situação</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    <a href="/" class="btn-voltar" style="color: white; border-color: white;">⬅ Voltar ao Menu</a>
+
+    <script src="/js/multas.js"></script>
+
+</body>
+</html>

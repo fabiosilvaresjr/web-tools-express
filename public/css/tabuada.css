@@ -1,0 +1,70 @@
+/* --- CAIXA PRINCIPAL --- */
+#calculadora-box {
+    background-color: lightblue;
+    width: 400px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="number"] {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    text-align: center;
+    width: 80%;
+    margin: auto;
+}
+
+button {
+    padding: 12px;
+    background: #4141ff;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2828ff;
+    transform: scale(1.02);
+}
+
+/* --- ÁREA DA TABUADA (A novidade!) --- */
+#resultado {
+    width: 400px;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    background: white; /* Fundo branco tipo papel */
+    display: none; /* Começa escondido */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    max-height: 300px; /* cria barra de rolagem */
+    overflow-y: auto;
+}
+
+/* Cada linha da tabuada */
+.linha-tabuada {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+    font-size: 18px;
+}
+
+/* Efeito zebra */
+.linha-tabuada:nth-child(even) {
+    background-color: #f9f9f9;
+}

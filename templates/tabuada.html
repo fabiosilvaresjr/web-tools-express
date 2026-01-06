@@ -1,45 +1,30 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Tabuada</title>
-        <link rel="stylesheet" href="estilo.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada Automática</title>
+    
+    <link rel="stylesheet" href="/css/tabuada.css">
+    <link rel="stylesheet" href="/css/global.css">
+</head>
+<body>
+    
+    <h1>Tabuada Automática</h1>
+    
+    <div id="calculadora-box"> 
+        <label for="numero">Quer ver a tabuada de qual número?</label>
+        <input type="number" name="numero" id="numero" placeholder="Digite um número">
         
-    </head>
-    <body>
-        
-        <header>
-            <h1>Tabuada Automática:</h1>    
-        </header>
-        
-        <section>
-            <div id="inicio"> 
-                Quer saber a tabuada de qual número? 
-                <input type="number" name="numero" id="numero">
-                <input type="button" value="Calcular" onclick="contar()"> </input>
+        <button onclick="contar()">Gerar Tabuada</button>
+    </div>
 
-            </div>
-
-            <div id="res">
-                <select id="tabuada" size = "10">
-                    <option> Digite um número a cima</option>
-                </select>
-
-
-            </div>
-        </section>
-        
-        <footer>
-            <P>&copy;FASJ</P>   
-        </footer>
+    <div id="resultado">
         </div>
-        
-        <script src="script.js"></script>
+    
+    <a href="/" class="btn-voltar" style="margin-top: 20px; color: white; border-color: white;">⬅ Voltar ao Menu</a>
 
+    <script src="/js/tabuada.js"></script>
 
-
-
-
-    </body>
+</body>
 </html>
