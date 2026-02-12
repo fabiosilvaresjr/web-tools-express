@@ -23,4 +23,4 @@ O portal está dividido em três seções principais:
 
 1. Clone o repositório:
    ```bash
-   git clone [https://github.com/SEU-USUARIO/web-tools-express.git](https://github.com/SEU-USUARIO/web-tools-express.git)
+   git clone [https://github.com/fabioasilvaresjr/web-tools-express.git](https://github.com/fabiosilvaresjr/web-tools-express.git)
